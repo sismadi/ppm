@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "Jika Anda memakai perangkat lunak atau data ini, mohon sitasi karya berikut."
+title: "Reproduction kit: server-side access control and audit logging for a serverless grant management platform"
+abstract: >-
+  Fixture, matriks otorisasi 324 kasus (54 operasi x 6 aktor), 12 mutan kebijakan,
+  skrip uji tamper, konkurensi, atomisitas, replay lifecycle, dan skrip latensi untuk
+  makalah ICIMPACT 2027. Implementasi Worker di dalamnya adalah re-implementasi referensi
+  dari deskripsi makalah, bukan kode sumber prototipe asli.
+type: software
+version: 0.1.0
+# date-released: YYYY-MM-DD   # isi saat rilis/tag pertama
+repository-code: "https://github.com/sismadi/ppm"
+# license: MIT                # isi sesuai LICENSE di repositori (kit belum menyertakan lisensi)
+# doi: 10.5281/zenodo.XXXXXXX # isi bila repositori diarsipkan di Zenodo
+keywords:
+  - access control
+  - audit logging
+  - serverless architecture
+  - research grant management
+  - compliance-by-design
+authors:
+  - family-names: Sismadi
+    given-names: Wawan
+    email: wawansismadi@ipwija.ac.id
+    affiliation: "Informatics, Universitas IPWIJA, Bogor, Indonesia"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: Martono
+    given-names: Besar Agung
+    email: agungmartono@ipwija.ac.id
+    affiliation: "Management, Universitas IPWIJA, Bogor, Indonesia"
+  - family-names: Widyastuti
+    given-names: Titing
+    email: titingwidyastuti@ipwija.ac.id
+    affiliation: "Management, Universitas IPWIJA, Bogor, Indonesia"
+preferred-citation:
+  type: conference-paper
+  title: "Retrofitting Server-Side Access Control and Audit Logging onto a Client-Trusted Serverless Grant Management Platform: A Compliance-by-Design Case Study"
+  authors:
+    - family-names: Sismadi
+      given-names: Wawan
+    - family-names: Martono
+      given-names: Besar Agung
+    - family-names: Widyastuti
+      given-names: Titing
+  collection-title: "ICIMPACT 2027"
+  year: 2027
+  # doi: ...        # isi setelah prosiding terbit
